@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Doeung Sreypy (@Sreypy)
 
-5th-year **Computer Science & ICE** student at the **Institute of Technology of Cambodia (ITC)** 🇰🇭  
+5th-year **Computer Science** student at the **Institute of Technology of Cambodia (ITC)** 🇰🇭  
 Focused on **Full-Stack & Mobile Development**, with growing interests in **AI** and **Network Security**.
 
 ---
