@@ -31,8 +31,6 @@ Focused on **Full-Stack & Mobile Development**, with growing interests in **AI**
 
 ### 📫 Reach Me
 - **Portfolio:** [doeung-sreypy.vercel.app](https://doeung-sreypy.vercel.app/)
-- **LinkedIn:** [Add your LinkedIn URL](https://www.linkedin.com/in/doeung-sreypy-0237ab413)
-- **Instagram:** [@_daa_lii_](https://instagram.com/_daa_lii_)
 
 ---
-*😄 Pronouns: she/her (daalii) · ⚡ Fun fact: still figuring out who I am??*
+*😄 Pronouns: she/her (daalii) · ⚡ Fun fact: Ask me about my code, not who I am. I’m still debugging that.*
